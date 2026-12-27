@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="RonBox">
+  <title>RonBox</title>
+
+  <!-- Arch -->
+  <path fill="#E50914" d="M55 474 C330 424 830 404 1150 478 C860 468 340 480 55 474 Z"/>
+
+  <!-- Wordmark -->
+  <g fill="#E50914" fill-rule="evenodd">
+    <!-- R -->
+    <path transform="translate(92 205) rotate(-7 82 240) scale(2.4)"
+      d="M0 0 H46 C61 0 68 10 68 27 V31 C68 47 61 57 46 58 L70 100 H42 L25 60 V100 H0 Z
+         M26 24 H41 C47 24 50 27 50 33 V35 C50 41 47 44 41 44 H26 Z"/>
+    <!-- o -->
+    <path transform="translate(265 185) rotate(-4 77 240) scale(2.4)"
+      d="M32 22 C13 22 2 34 2 51 V73 C2 90 13 102 32 102 C51 102 62 90 62 73 V51 C62 34 51 22 32 22 Z
+         M32 45 C27 45 25 49 25 55 V69 C25 75 27 79 32 79 C37 79 39 75 39 69 V55 C39 49 37 45 32 45 Z"/>
+    <!-- n -->
+    <path transform="translate(429 170) rotate(-1 79 240) scale(2.4)"
+      d="M0 26 H24 V37 C28 28 37 22 46 22 C58 22 66 32 66 50 V100 H40 V57 C40 49 38 46 33.5 46 C29 46 27 49 27 57 V100 H0 Z"/>
+    <!-- B -->
+    <path transform="translate(597 164) rotate(2 82 240) scale(2.4)"
+      d="M0 0 H46 C60 0 67 9 67 24 V29 C67 41 62 47 53 50 C63 53 68 61 68 74 V76 C68 92 60 100 46 100 H0 Z
+         M26 23 H40 C45 23 47 26 47 31 V32 C47 37 45 40 40 40 H26 Z
+         M26 60 H40 C45 60 47 63 47 68 V70 C47 76 45 79 40 79 H26 Z"/>
+    <!-- o -->
+    <path transform="translate(770 172) rotate(5 77 240) scale(2.4)"
+      d="M32 22 C13 22 2 34 2 51 V73 C2 90 13 102 32 102 C51 102 62 90 62 73 V51 C62 34 51 22 32 22 Z
+         M32 45 C27 45 25 49 25 55 V69 C25 75 27 79 32 79 C37 79 39 75 39 69 V55 C39 49 37 45 32 45 Z"/>
+    <!-- x -->
+    <path transform="translate(934 192) rotate(8.5 86 240) scale(2.4)"
+      d="M0 26 H29 L36 49 L43 26 H72 L48 63 L72 100 H43 L36 78 L29 100 H0 L24 63 Z"/>
+  </g>
+</svg>
